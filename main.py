@@ -6,7 +6,7 @@ def calculate_total_bill(
     caesar_salad_price=110
 ):
     # Return the sum of all item prices
-    return spaghetti_carbonara_price + garlic_bread_price + caesar_salad_price
+    total_bill = spaghetti_carbonara_price + garlic_bread_price + caesar_salad_price
 
 
 def generate_message(event=None):
@@ -33,6 +33,7 @@ def generate_message(event=None):
     # Display the message
     output = document.getElementById("output")
     output.innerText += message + "\n\n"
+
 
 
 
