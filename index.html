@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ICT 10 PYTHON</title>
+
+  <!-- PyScript core files -->
+  <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+  <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+
+  <!-- Bootstrap for styling -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- PyScript configuration: interpreter setup -->
+  <script type="text/py-config">
+    [[interpreters]]
+    python = "https://pyscript.net/releases/2024.1.1/python-cdn.json"
+  </script>
+</head>
+<body class="bg-light p-4">
+  <div class="container">
+    <h2 class="mb-4 text-primary">📘 String Showcase: My Basic Info</h2>
+
+    <!-- Input fields for name, age, and school -->
+    <div class="mb-3">
+      <label for="name" class="form-label">Name:</label>
+      <input type="text" id="name" class="form-control">
+    </div>
+      <div class="mb-3">
+      <label for="Location" class="form-label">Location</label>
+      <input type="text" id="Location" class="form-control">
+    </div>
+      <div class="mb-3">
+      <label for="Phone-number" class="form-label">Phone number</label>
+      <input type="text" id="Phone-number" class="form-control">
+    </div>
+            <h1>Products</h1>
+      <div class="mb-3">
+       <label for="Spaghetti Carbonara" class="form-label">Spaghetti Carbonara</label>
+      <input type="checkbox" id="Spaghetti_Carbonara" value==100">
+    </div>
+     <div class="mb-3">
+       <label for="Garlic Bread" class="form-label">Garlic Bread</label>
+      <input type="checkbox" id="Garlic_Bread" value==50>
+    </div>
+     <div class="mb-3">
+       <label for="Caesar Salad" class="form-label">Caesar Salad</label>
+      <input type="checkbox" id="CaesarSalad" value==100>
+    </div>
+   
+
+
+    <!-- Button triggers Python function via py-click -->
+    <button py-click="generate_message" class="btn btn-primary">Generate Message</button>
+
+    <!-- Output area styled with Bootstrap and pre-line formatting -->
+    <div id="output" class="mt-4 p-3 bg-info-subtle border rounded" style="white-space: pre-line;"></div>
+  </div>
+
+  <!-- Python code using PyScript -->
+   <script type="py" src="main.py"></script>
+
+</body>
+</html>
+
