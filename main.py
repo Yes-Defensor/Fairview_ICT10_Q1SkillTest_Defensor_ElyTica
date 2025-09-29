@@ -1,10 +1,5 @@
 from pyscript import document, display
 
-
-def spaghetti_carbonara_price(documentgetElementById("Spaghetti_Carbonara").checked):
-    return 120 if document.getElementById("Spaghetti_Carbonara").checked else 0
-
-
 def calculate_total_bill(
     spaghetti_carbonara_price=120,
     garlic_bread_price=50,
@@ -38,6 +33,7 @@ def generate_message(event=None):
     # Display the message
     output = document.getElementById("output")
     output.innerText += message + "\n\n"
+
 
 
 
